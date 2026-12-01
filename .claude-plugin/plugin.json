@@ -1,0 +1,10 @@
+{
+  "name": "humblebrag",
+  "version": "1.0.0",
+  "description": "Turns the project you just built into launch posts for Reddit, Show HN, Product Hunt and X that follow each community's rules and don't read like ads, plus a posting schedule and honest replies to comments.",
+  "author": { "name": "SkillNest", "url": "https://skillnest.dev" },
+  "homepage": "https://github.com/skillnest-dev/humblebrag",
+  "repository": "https://github.com/skillnest-dev/humblebrag",
+  "license": "MIT",
+  "keywords": ["launch", "marketing", "reddit", "hacker-news", "product-hunt", "indie-hackers", "skills"]
+}

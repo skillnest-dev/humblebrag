@@ -1,0 +1,12 @@
+{
+  "name": "humblebrag",
+  "description": "humblebrag by SkillNest (skillnest.dev)",
+  "owner": { "name": "SkillNest", "url": "https://skillnest.dev" },
+  "plugins": [
+    {
+      "name": "humblebrag",
+      "source": "./",
+      "description": "Launch posts for Reddit, Show HN, Product Hunt and X that follow the rules and don't read like ads."
+    }
+  ]
+}
